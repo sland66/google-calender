@@ -1,8 +1,8 @@
 name: Kalender aktualisieren
 on:
   schedule:
-    - cron: "0 * * * *"
-  workflow_dispatch:
+    - cron: "0 * * * *"   # jede Stunde
+  workflow_dispatch:       # zusätzlich per Knopfdruck
 permissions:
   contents: write
 jobs:
@@ -10,15 +10,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
       - name: Termine abrufen
         env:
           ICAL_URL: ${{ secrets.ICAL_URL }}
         run: |
-          curl -sfL "$ICAL_URL" -o kalender.ics
-          pip install "icalendar>=6,<8" "recurring-ical-events>=3,<4"
+          curl -sL "$ICAL_URL" -o kalender.ics
+          pip install ics
           python umwandeln.py
       - name: Speichern
         run: |
