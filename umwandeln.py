@@ -1,4 +1,4 @@
-"""Liest kalender.ics (vom Workflow heruntergeladen) und schreibt events.json.
+"""Liest  kalender.ics (vom Workflow heruntergeladen) und schreibt events.json.
 Nur KOMMENDE Termine. Serien, Ausnahmen, ganztägige Termine und Zeitzonen werden berücksichtigt.
 """
 TAGE_VORAUS = 180            # so viele Tage in die Zukunft
