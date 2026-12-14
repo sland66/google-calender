@@ -9,14 +9,6 @@
    "description": ""
   },
   {
-   "title": "Amtsleiterrunde",
-   "start": "2026-12-14T10:00:00+01:00",
-   "end": "2026-12-14T12:00:00+01:00",
-   "allDay": false,
-   "location": "Ratssaal",
-   "description": ""
-  },
-  {
    "title": "Aufklärungsgespräch Kitaly Ausschreibung Mittagsverpflegung",
    "start": "2026-12-14T12:30:00+01:00",
    "end": "2026-12-14T14:00:00+01:00",
@@ -44,6 +36,22 @@
    "title": "Schulung Kämmereiamt",
    "start": "2026-12-15T09:00:00+01:00",
    "end": "2026-12-15T16:00:00+01:00",
+   "allDay": false,
+   "location": "Ratssaal",
+   "description": ""
+  },
+  {
+   "title": "Projektbesprechung Zeyher-Grundschule",
+   "start": "2026-12-16T11:00:00+01:00",
+   "end": "2026-12-16T14:15:00+01:00",
+   "allDay": false,
+   "location": "Ratssaal",
+   "description": ""
+  },
+  {
+   "title": "Gemeinderatssitzung",
+   "start": "2026-12-16T17:00:00+01:00",
+   "end": "2026-12-16T20:00:00+01:00",
    "allDay": false,
    "location": "Ratssaal",
    "description": ""
