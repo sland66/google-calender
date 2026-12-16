@@ -1,14 +1,6 @@
 {
  "events": [
   {
-   "title": "Gemeinderatssitzung",
-   "start": "2026-12-16T17:00:00+01:00",
-   "end": "2026-12-16T20:00:00+01:00",
-   "allDay": false,
-   "location": "Ratssaal",
-   "description": ""
-  },
-  {
    "title": "Vorstellungsgespräche",
    "start": "2026-12-17T08:00:00+01:00",
    "end": "2026-12-17T15:00:00+01:00",
