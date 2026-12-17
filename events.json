@@ -2,14 +2,6 @@
  "events": [
   {
    "title": "Vorstellungsgespräche",
-   "start": "2026-12-17T08:00:00+01:00",
-   "end": "2026-12-17T15:00:00+01:00",
-   "allDay": false,
-   "location": "Raum Lunéville",
-   "description": ""
-  },
-  {
-   "title": "Vorstellungsgespräche",
    "start": "2026-12-18T08:00:00+01:00",
    "end": "2026-12-18T13:00:00+01:00",
    "allDay": false,
